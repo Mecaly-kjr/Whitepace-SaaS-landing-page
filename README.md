@@ -1,26 +1,29 @@
 # 🏷 Whitepace SaaS Landing Page
 
-A responsive SaaS landing page that showcases project management, team collaboration, pricing plans and productivity features.
+A responsive SaaS landing page recreated from Figma using HTML5 and CSS3.
 
 ---
 
 ## 📌 Problem Statement
 
-Many teams and businesses need a simple and organised way to manage projects, collaborate and improve productivity. However, presenting these services clearly online is important for attracting users and explaining the value of a product.
+Many teams and individuals need an organised way to manage projects, collaborate with colleagues and improve productivity.
 
-This project recreates the Whitepace SaaS landing page to demonstrate a modern, responsive and user-friendly website using HTML and CSS.
+Whitepace presents a project management platform designed to help users organise tasks, share information and work together.
+
+This project recreates the Whitepace SaaS landing page from a Figma design as part of my frontend development learning journey at Rebase Code Camp.
 
 ---
 
 ## 🎯 Project Goals
 
 - Recreate the Whitepace landing page from the provided Figma design.
-- Build all sections from the header to the footer.
-- Create responsive layouts for mobile, tablet and desktop.
-- Present project management and collaboration features.
-- Display three pricing plans.
-- Showcase sponsors, app integrations and customer testimonials.
-- Practise semantic HTML and modern CSS layouts.
+- Build a complete webpage from the header to the footer.
+- Create a responsive layout for mobile, tablet and desktop.
+- Use semantic HTML5 to structure the webpage.
+- Use CSS3 to style the website.
+- Practise Flexbox and CSS Grid.
+- Organise images, icons and logos correctly.
+- Improve my frontend development skills.
 
 ---
 
@@ -30,64 +33,62 @@ This project recreates the Whitepace SaaS landing page to demonstrate a modern, 
 
 - HTML5
 - CSS3
-- CSS Flexbox
+- Flexbox
 - CSS Grid
+- CSS Media Queries
 
-**Typography:**
+**Backend:**
 
-- Google Fonts
+- Not applicable (frontend-only project)
+
+**Database:**
+
+- Not applicable
 
 **Other Tools:**
 
-- Git & GitHub
+- Figma (Design Reference)
+- Google Fonts
 - Visual Studio Code
-- Figma
+- Git & GitHub
 - GitHub Pages (Deployment)
 
 ---
 
 ## 🖥 Features
 
-- Responsive navigation and hero section.
+- Responsive header and navigation.
+- Whitepace logo and hero section.
 - Project Management section.
 - Work Together section.
-- Extension and Customise sections.
-- Three pricing plan cards.
+- Use as Extension section.
+- Customise It to Your Needs section.
+- Three pricing plans: Free, Personal and Organization.
 - Your Work, Everywhere You Are section.
 - 100% Your Data section.
 - Sponsors section.
 - Apps Integration section.
 - Customer Testimonials.
-- Final Call to Action.
-- Responsive footer.
-- Mobile-first design.
-- CSS hover and focus effects.
+- Final Call to Action section.
+- Complete footer with navigation and social media icons.
 - CSS-only mobile navigation.
+- Responsive layouts for mobile, tablet and desktop.
 
 ---
 
 ## 📷 Screenshots
 
-Add screenshots after completing the website.
+### Website Screenshots
 
-**Desktop View (1440px)**
-![Desktop Screenshot](assets/images/desktop.png)
+![Whitepace Screenshot 1](assets/images/Screenshot%20From%202026-11-30%2014-08-33.png)
 
-**Tablet View (768px)**
-![Tablet Screenshot](assets/images/tablet.png)
+![Whitepace Screenshot 2](assets/images/Screenshot%20From%202026-11-30%2014-08-48.png)
 
-**Mobile View (320px)**
-![Mobile Screenshot](assets/images/mobile.png)
+![Whitepace Screenshot 3](assets/images/Screenshot%20From%202026-11-30%2014-03-31.png)
 
----
+![Whitepace Screenshot 4](assets/images/Screenshot%20From%202026-11-30%2014-04-40.png)
 
-## 🔗 Live Demo
-
-**Live Website:** Add your GitHub Pages link here.
-
-**Figma Design:** [Whitepace SaaS Landing Page](https://www.figma.com/design/Ip0YLscX7e46Dxu1cVreDB/Whitepace---SaaS-Landing-Page-(Community)?node-id=9-100)
-
-**GitHub Repository:** [Whitepace SaaS Landing Page](https://github.com/Mecaly-kjr/Whitepace-SaaS-landing-page)
+![Whitepace Screenshot 5](assets/images/Screenshot%20From%202026-11-30%2014-06-10.png)
 
 ---
 
@@ -99,7 +100,7 @@ Clone the repository:
 git clone https://github.com/Mecaly-kjr/Whitepace-SaaS-landing-page.git
 ```
 
-Navigate into the project folder:
+Enter the project folder:
 
 ```bash
 cd Whitepace-SaaS-landing-page
@@ -113,54 +114,59 @@ code .
 
 Run the project:
 
-Open `index.html` in your browser or use the Live Server extension in VS Code.
+- Open `index.html` in your web browser.
+- Alternatively, use the Live Server extension in VS Code.
 
-No dependencies or installation packages are required.
+No npm installation or backend setup is required.
 
 ---
 
 ## 🧠 Challenges Faced
 
-- Recreating the Figma design accurately using only HTML and CSS.
-- Maintaining consistent spacing, colours and typography.
+- Converting a Figma design into HTML and CSS.
+- Matching the design's colours, spacing and typography.
+- Choosing suitable image dimensions and maintaining image proportions.
 - Creating responsive layouts for different screen sizes.
-- Organising multiple sections with reusable CSS styles.
-- Making the mobile navigation work without JavaScript.
-- Preventing horizontal scrolling on smaller screens.
+- Using CSS Grid and Flexbox to organise content.
+- Building a mobile navigation menu without JavaScript.
+- Organising project assets and folders.
 
 ---
 
 ## 📚 What I Learned
 
-- Writing semantic HTML5.
-- Building responsive websites with CSS Flexbox and Grid.
-- Using CSS custom properties.
-- Applying mobile-first responsive design.
-- Working with Google Fonts and image assets.
-- Converting Figma designs into web layouts.
-- Managing project versions using Git and GitHub.
+- How to structure a complete webpage using HTML5.
+- How to style websites using CSS3.
+- How to use Flexbox and CSS Grid.
+- How to create responsive websites using media queries.
+- How to work with images, SVGs, logos and Google Fonts.
+- How to convert a Figma design into a real webpage.
+- How to organise project files.
+- How to use Git and GitHub for version control.
 
 ---
 
 ## 🚀 Future Improvements
 
-- Improve visual accuracy against the Figma design.
-- Optimise images for faster loading.
-- Improve accessibility and keyboard navigation.
-- Add more responsive refinements.
-- Deploy and maintain the website with GitHub Pages.
+- Improve the accuracy of the website compared with the Figma design.
+- Test more screen sizes and devices.
+- Improve accessibility.
+- Optimise images for better loading performance.
+- Refine spacing, typography and alignment.
+- Deploy the completed website.
 
 ---
 
 ## 👨🏽‍💻 Author
 
-**Mecaly Luther Bobbilla**
+Mecaly Luther Bobbilla
 
-Computer Engineering Graduate | Aspiring Frontend Developer
+[mecalyluther64@gmail.com](mailto:mecalyluther64@gmail.com)
 
-🌍 Based in Cameroon
+Junior Developer | Software Engineering
 
-💻 Interested in Web Development, UI Design and Technology.
+Currently improving my frontend development skills through Rebase Code Camp.
 
-**Quote:** Disability is not inability.
+**Personal Motto:** Disability is not inability.
 
+Based in Cameroon.
