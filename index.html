@@ -1,22 +1,27 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Whitepace project management software helps teams collaborate, plan, and manage everyday tasks."
+    />
     <title>Whitepace – Get More Done</title>
 
-    <link rel="preconnect" href="https://googleapis.com" />
-    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <!-- ================= HEADER & HERO SECTION ================= -->
+    <!-- HEADER AND HERO -->
     <div class="hero-wrapper">
-      <!-- Decorative Background Waves -->
       <img
         src="assets/images/Element.png"
         alt=""
@@ -24,10 +29,9 @@
         aria-hidden="true"
       />
 
-      <!-- Header -->
       <header class="site-header">
         <div class="container header-inner">
-          <a href="#" class="brand-logo" aria-label="Whitepace Home">
+          <a href="#" class="brand-logo" aria-label="Whitepace home">
             <img
               src="assets/images/Logo.png"
               alt="Whitepace logo"
@@ -36,60 +40,64 @@
             />
           </a>
 
-          <!-- CSS-only Mobile Menu Toggle -->
           <input
             type="checkbox"
             id="menu-toggle"
             class="menu-toggle"
-            aria-hidden="true"
           />
-          <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">
+
+          <label
+            for="menu-toggle"
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+          >
             <span></span>
             <span></span>
             <span></span>
           </label>
 
           <div class="nav-wrapper">
-            <nav class="main-nav" aria-label="Primary Navigation">
-              <a href="#project-management"
-                >Products
-                <span class="chevron" aria-hidden="true">&#8964;</span></a
-              >
-              <a href="#work-together"
-                >Solutions
-                <span class="chevron" aria-hidden="true">&#8964;</span></a
-              >
-              <a href="#resources"
-                >Resources
-                <span class="chevron" aria-hidden="true">&#8964;</span></a
-              >
-              <a href="#pricing"
-                >Pricing
-                <span class="chevron" aria-hidden="true">&#8964;</span></a
-              >
+            <nav class="main-nav" aria-label="Primary navigation">
+              <a href="#project-management">
+                Products
+                <span class="chevron" aria-hidden="true">&#8964;</span>
+              </a>
+              <a href="#work-together">
+                Solutions
+                <span class="chevron" aria-hidden="true">&#8964;</span>
+              </a>
+              <a href="#apps">
+                Resources
+                <span class="chevron" aria-hidden="true">&#8964;</span>
+              </a>
+              <a href="#pricing">
+                Pricing
+                <span class="chevron" aria-hidden="true">&#8964;</span>
+              </a>
             </nav>
 
             <div class="header-buttons">
-              <a href="#login" class="btn btn-login">Login</a>
+              <a href="#cta" class="btn btn-login">Login</a>
               <a href="#pricing" class="btn btn-blue">
-                Try Whitepace free <span aria-hidden="true">&rarr;</span>
+                Try Whitepace free
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
         </div>
       </header>
 
-      <!-- Hero Content -->
       <section class="hero-section">
         <div class="container hero-grid">
           <div class="hero-text">
             <h1>Get More Done with whitepace</h1>
             <p>
               Project management software that enables your teams to
-              collaborate, plan, analyze and manage everyday tasks
+              collaborate, plan, analyze and manage everyday tasks.
             </p>
             <a href="#pricing" class="btn btn-blue btn-hero">
-              Try Whitepace free <span aria-hidden="true">&rarr;</span>
+              Try Whitepace free
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
@@ -106,10 +114,10 @@
       </section>
     </div>
 
-    <!-- ================= MAIN CONTENT ================= -->
+    <!-- MAIN CONTENT -->
     <main>
+      <!-- PROJECT MANAGEMENT AND WORK TOGETHER -->
       <section id="project-management" class="work-management">
-        <!-- Decorative Left Contour Lines -->
         <img
           src="assets/images/BACKGROUND.png"
           alt=""
@@ -118,7 +126,6 @@
         />
 
         <div class="container">
-          <!-- Block 1: Project Management -->
           <div class="feature-row">
             <div class="feature-text">
               <h2>
@@ -127,11 +134,12 @@
               </h2>
               <p>
                 Images, videos, PDFs and audio files are supported. Create math
-                expressions and diagrams directly from the app. Take photos with
-                the mobile app and save them to a note.
+                expressions and diagrams directly from the app. Take photos
+                with the mobile app and save them to a note.
               </p>
               <a href="#pricing" class="btn btn-blue btn-feature">
-                Get Started <span aria-hidden="true">&rarr;</span>
+                Get Started
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
 
@@ -146,17 +154,17 @@
             </div>
           </div>
 
-          <!-- Block 2: Work Together -->
           <div id="work-together" class="feature-row feature-row-reverse">
             <div class="feature-text">
               <h2>Work <span class="yellow-underline">together</span></h2>
               <p>
                 With whitepace, share your notes with your colleagues and
-                collaborate on them. You can also publish a note to the internet
-                and share the URL with others.
+                collaborate on them. You can also publish a note to the
+                internet and share the URL with others.
               </p>
               <a href="#pricing" class="btn btn-blue btn-feature">
-                Try it now <span aria-hidden="true">&rarr;</span>
+                Try it now
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
 
@@ -173,7 +181,7 @@
         </div>
       </section>
 
-      <!-- ================= USE AS EXTENSION SECTION ================= -->
+      <!-- EXTENSION -->
       <section id="extension" class="extension-section">
         <div class="container">
           <div class="feature-row extension-row">
@@ -184,7 +192,8 @@
                 to save web pages or take screenshots as notes.
               </p>
               <a href="#pricing" class="btn btn-blue btn-feature">
-                Let’s Go <span aria-hidden="true">&rarr;</span>
+                Let's Go
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
 
@@ -201,20 +210,25 @@
         </div>
       </section>
 
-      <!--=========================== CUSTOMISE IT YTO YOUR NEED SECTION ===================================-->
+      <!-- CUSTOMISE -->
       <section id="customise" class="customise-section">
         <div class="container">
           <div class="feature-row feature-row-reverse">
             <div class="feature-text">
               <h2>
-                Customise it to <br />
+                Customise it to<br />
                 <span class="yellow-underline">Your needs</span>
               </h2>
-              <p>Customise the app with plugins, Custom themes and multiple</p>
-              <a href="#pricing" class="btn btn-blue btn-feature"
-                >Let's get <span aria-hidden="true">&rarr;</span></a
-              >
+              <p>
+                Customise the app with plugins, custom themes and multiple
+                options to make your workspace work for you.
+              </p>
+              <a href="#pricing" class="btn btn-blue btn-feature">
+                Let's get started
+                <span aria-hidden="true">&rarr;</span>
+              </a>
             </div>
+
             <div class="feature-media">
               <img
                 src="assets/images/undraw_software-engineer_ljie.svg"
@@ -228,77 +242,75 @@
         </div>
       </section>
 
-      <!-- ================= PRICING ("CHOOSE YOUR PLAN") SECTION ================= -->
+      <!-- PRICING -->
       <section id="pricing" class="pricing-section">
         <div class="container">
           <div class="pricing-header">
             <h2>Choose <span class="yellow-underline">Your Plan</span></h2>
             <p>
               Whether you want to get organized, keep your personal life on
-              track, or boost workplace productivity, Evernote has the right
+              track, or boost workplace productivity, Whitepace has the right
               plan for you.
             </p>
           </div>
 
           <div class="pricing-grid">
-            <!-- Free Plan -->
             <article class="pricing-card">
               <h3>Free</h3>
               <p class="plan-price">$0</p>
-              <p class="plan-tagline">Capture ideas and find them quickly</p>
+              <p class="plan-tagline">
+                Capture ideas and find them quickly
+              </p>
               <ul class="plan-features">
                 <li>Sync unlimited devices</li>
-                <li>10 GB monthly uploads</li>
-                <li>200 MB max. note size</li>
-                <li>Customize Home dashboard and access extra widgets</li>
-                <li>Connect primary Google Calendar account</li>
-                <li>
-                  Add due dates, reminders, and notifications to your tasks
-                </li>
+                <li>Basic note-taking features</li>
+                <li>Organise your notes</li>
+                <li>Share notes with others</li>
+                <li>Access your notes anywhere</li>
               </ul>
               <a href="#cta" class="btn btn-plan-outline">Get Started</a>
             </article>
 
-            <!-- Personal Plan (Featured Center Card) -->
             <article class="pricing-card featured">
               <h3>Personal</h3>
               <p class="plan-price">$11.99</p>
-              <p class="plan-tagline">Keep home and family on track</p>
+              <p class="plan-tagline">
+                Keep home and family on track
+              </p>
               <ul class="plan-features">
                 <li>Sync unlimited devices</li>
                 <li>10 GB monthly uploads</li>
-                <li>200 MB max. note size</li>
-                <li>Customize Home dashboard and access extra widgets</li>
-                <li>Connect primary Google Calendar account</li>
-                <li>
-                  Add due dates, reminders, and notifications to your tasks
-                </li>
+                <li>200 MB maximum note size</li>
+                <li>Customise your dashboard</li>
+                <li>Connect Google Calendar</li>
+                <li>Add reminders and notifications</li>
               </ul>
-              <a href="#cta" class="btn btn-blue btn-plan-featured"
-                >Get Started</a
-              >
+              <a href="#cta" class="btn btn-blue btn-plan-featured">
+                Get Started
+              </a>
             </article>
-            <!-- Organization Plan -->
+
             <article class="pricing-card">
               <h3>Organization</h3>
               <p class="plan-price">$49.99</p>
-              <p class="plan-tagline">Capture ideas and find them quickly</p>
+              <p class="plan-tagline">
+                Capture ideas and find them quickly
+              </p>
               <ul class="plan-features">
-                <li>Sync unlimited devices</li>
-                <li>10 GB monthly uploads</li>
-                <li>200 MB max. note size</li>
-                <li>Customize Home dashboard and access extra widgets</li>
-                <li>Connect primary Google Calendar account</li>
-                <li>
-                  Add due dates, reminders, and notifications to your tasks
-                </li>
+                <li>Team collaboration tools</li>
+                <li>Shared workspaces</li>
+                <li>Manage team members</li>
+                <li>Advanced team organisation</li>
+                <li>Share information securely</li>
+                <li>Manage projects together</li>
               </ul>
               <a href="#cta" class="btn btn-plan-outline">Get Started</a>
             </article>
           </div>
         </div>
       </section>
-      <!-- ================= YOUR WORK, EVERYWHERE YOU ARE SECTION ================= -->
+
+      <!-- EVERYWHERE -->
       <section id="everywhere" class="everywhere-section">
         <img
           src="assets/images/everywhere-contours.svg"
@@ -309,21 +321,23 @@
 
         <div class="container everywhere-content">
           <h2>
-            Your work, everywhere <span class="blue-underline">you are</span>
+            Your work, everywhere
+            <span class="blue-underline">you are</span>
           </h2>
           <p>
             Access your notes from your computer, phone or tablet by
-            synchronising with various services, including whitepace, Dropbox
-            and OneDrive. The app is available on Windows, macOS, Linux, Android
-            and iOS. A terminal app is also available!
+            synchronising with various services, including Whitepace, Dropbox
+            and OneDrive. The app is available on Windows, macOS, Linux,
+            Android and iOS. A terminal app is also available!
           </p>
           <a href="#cta" class="btn btn-blue btn-feature">
-            Try Taskey <span aria-hidden="true">&rarr;</span>
+            Try Taskey
+            <span aria-hidden="true">&rarr;</span>
           </a>
         </div>
       </section>
 
-      <!-- ================= 100% YOUR DATA SECTION ================= -->
+      <!-- YOUR DATA -->
       <section id="your-data" class="your-data-section">
         <div class="container">
           <div class="feature-row">
@@ -331,19 +345,20 @@
               <h2>100% <span class="yellow-underline">your data</span></h2>
               <p>
                 The app is open source and your notes are saved to an open
-                format, so you'll always have access to them. Uses End-To-End
-                Encryption (E2EE) to secure your notes and ensure no-one but
-                yourself can access them.
+                format, so you'll always have access to them. Uses end-to-end
+                encryption to secure your notes and ensure no one but yourself
+                can access them.
               </p>
               <a href="#cta" class="btn btn-blue btn-feature">
-                Read more <span aria-hidden="true">&rarr;</span>
+                Read more
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
 
             <div class="feature-media">
               <img
                 src="assets/images/Element-2.png"
-                alt="End-to-end encryption, key, database, lock, and shield security diagram"
+                alt="Security diagram showing encryption, database, lock, and shield"
                 class="your-data-image"
                 width="681"
                 height="381"
@@ -353,7 +368,7 @@
         </div>
       </section>
 
-      <!-- ================= OUR SPONSORS SECTION ================= -->
+      <!-- SPONSORS -->
       <section id="sponsors" class="sponsors-section">
         <div class="container">
           <div class="sponsors-header">
@@ -397,7 +412,7 @@
         </div>
       </section>
 
-      <!-- ================= APPS INTEGRATION SECTION ================= -->
+      <!-- APPS INTEGRATION -->
       <section id="apps" class="apps-section">
         <img
           src="assets/images/Element.png"
@@ -412,18 +427,19 @@
               <h2>Work with Your Favorite Apps Using whitepace</h2>
               <p>
                 Whitepace teams up with your favorite software. Integrate with
-                over 1000+ apps with Zapier to have all the tools you need for
+                over 1000 apps with Zapier to have all the tools you need for
                 your project success.
               </p>
               <a href="#cta" class="btn btn-blue btn-feature">
-                Read more <span aria-hidden="true">&rarr;</span>
+                Read more
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
 
             <div class="feature-media">
               <img
                 src="assets/images/Apps.png"
-                alt="Whitepace integrating with Gmail, Slack, Dropbox, Google Drive, Outlook, and Google Calendar"
+                alt="Whitepace integrations with Gmail, Slack, Dropbox, Google Drive, Outlook, and Google Calendar"
                 class="apps-image"
                 width="582"
                 height="471"
@@ -433,15 +449,17 @@
         </div>
       </section>
 
-      <!-- ================= TESTIMONIALS ("WHAT OUR CLIENTS SAYS") ================= -->
+      <!-- TESTIMONIALS -->
       <section id="testimonials" class="testimonials-section">
         <div class="container">
           <div class="testimonials-header">
-            <h2>What Our Clients <span class="yellow-underline">Says</span></h2>
+            <h2>
+              What Our Clients
+              <span class="yellow-underline">Say</span>
+            </h2>
           </div>
 
           <div class="testimonials-grid">
-            <!-- Card 1 (White) -->
             <article class="testimonial-card card-white">
               <img
                 src="assets/images/Group-11.png"
@@ -452,7 +470,7 @@
                 aria-hidden="true"
               />
               <p class="testimonial-quote">
-                Whitepate is designed as a collaboration tool for businesses
+                Whitepace is designed as a collaboration tool for businesses
                 that is a full project management solution.
               </p>
               <hr class="testimonial-divider" />
@@ -473,7 +491,6 @@
               </div>
             </article>
 
-            <!-- Card 2 (Blue) -->
             <article class="testimonial-card card-blue">
               <img
                 src="assets/images/Quote.png"
@@ -484,28 +501,25 @@
                 aria-hidden="true"
               />
               <p class="testimonial-quote">
-                Whitepate is designed as a collaboration tool for businesses
-                that is a full project management solution.
+                Whitepace helps teams work together, organise projects and
+                manage their everyday tasks more effectively.
               </p>
               <hr class="testimonial-divider" />
               <div class="testimonial-author">
                 <img
                   src="assets/images/Avater-2.png"
-                  alt="Oberon Shaw"
+                  alt="Client testimonial portrait"
                   class="author-avatar"
                   width="95"
                   height="95"
                 />
                 <div>
-                  <h3 class="author-name">Oberon Shaw, MCH</h3>
-                  <p class="author-role">
-                    Head of Talent Acquisition, North America
-                  </p>
+                  <h3 class="author-name">Client Two</h3>
+                  <p class="author-role">Project Manager</p>
                 </div>
               </div>
             </article>
 
-            <!-- Card 3 (Blue) -->
             <article class="testimonial-card card-blue">
               <img
                 src="assets/images/Quote.png"
@@ -516,29 +530,26 @@
                 aria-hidden="true"
               />
               <p class="testimonial-quote">
-                Whitepate is designed as a collaboration tool for businesses
-                that is a full project management solution.
+                Whitepace gives our team a convenient way to share information
+                and keep important work organised.
               </p>
               <hr class="testimonial-divider" />
               <div class="testimonial-author">
                 <img
                   src="assets/images/avater-3.png"
-                  alt="Oberon Shaw"
+                  alt="Client testimonial portrait"
                   class="author-avatar"
                   width="95"
                   height="95"
                 />
                 <div>
-                  <h3 class="author-name">Oberon Shaw, MCH</h3>
-                  <p class="author-role">
-                    Head of Talent Acquisition, North America
-                  </p>
+                  <h3 class="author-name">Client Three</h3>
+                  <p class="author-role">Team Leader</p>
                 </div>
               </div>
             </article>
           </div>
 
-          <!-- Static Pagination Dots Indicator -->
           <div class="testimonial-dots" aria-hidden="true">
             <span class="dot"></span>
             <span class="dot active"></span>
@@ -547,7 +558,7 @@
         </div>
       </section>
 
-      <!-- ================= FINAL CTA ("TRY WHITEPACE TODAY") ================= -->
+      <!-- FINAL CALL TO ACTION -->
       <section id="cta" class="cta-section">
         <div class="container cta-inner">
           <h2>Try Whitepace today</h2>
@@ -556,9 +567,11 @@
             Add your whole team as your needs grow.
           </p>
           <a href="#pricing" class="btn btn-blue btn-feature">
-            Try Taskey free <span aria-hidden="true">&rarr;</span>
+            Try Taskey free
+            <span aria-hidden="true">&rarr;</span>
           </a>
           <p class="cta-contact">On a big team? Contact sales</p>
+
           <div class="os-logos">
             <img
               src="assets/images/apple-black-logo 2.png"
@@ -574,7 +587,7 @@
             />
             <img
               src="assets/images/Group-1.png"
-              alt="Android OS"
+              alt="Android"
               width="60"
               height="60"
             />
@@ -583,12 +596,12 @@
       </section>
     </main>
 
-    <!-- ================= FOOTER ================= -->
+    <!-- FOOTER -->
     <footer id="footer" class="site-footer">
       <div class="container">
         <div class="footer-top">
           <div class="footer-brand">
-            <a href="#" class="brand-logo" aria-label="Whitepace Home">
+            <a href="#" class="brand-logo" aria-label="Whitepace home">
               <img
                 src="assets/images/Logo.png"
                 alt="Whitepace logo"
@@ -597,8 +610,8 @@
               />
             </a>
             <p class="footer-desc">
-              whitepace was created for the new ways we live and work. We make a
-              better workspace around the world
+              whitepace was created for the new ways we live and work. We make
+              a better workspace around the world.
             </p>
           </div>
 
@@ -635,7 +648,8 @@
               Get started for free. Add your whole team as your needs grow.
             </p>
             <a href="#pricing" class="btn btn-blue btn-footer">
-              Start today <span aria-hidden="true">&rarr;</span>
+              Start today
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
@@ -653,21 +667,22 @@
                   height="19"
                   aria-hidden="true"
                 />
-                English <span aria-hidden="true">&#8964;</span>
+                English
+                <span aria-hidden="true">&#8964;</span>
               </a>
             </li>
             <li><a href="#footer">Terms &amp; privacy</a></li>
             <li><a href="#your-data">Security</a></li>
             <li><a href="#footer">Status</a></li>
-            <li><span>&copy;2021 Whitepace LLC.</span></li>
+            <li><span>&copy; 2021 Whitepace LLC.</span></li>
           </ul>
 
-          <ul class="social-links" aria-label="Social Media">
+          <ul class="social-links" aria-label="Social media">
             <li>
               <a href="#footer" aria-label="Facebook">
                 <img
                   src="assets/images/_x30_1._Facebook.png"
-                  alt="Facebook"
+                  alt=""
                   width="9"
                   height="17"
                 />
@@ -677,7 +692,7 @@
               <a href="#footer" aria-label="Twitter">
                 <img
                   src="assets/images/Group.png"
-                  alt="Twitter"
+                  alt=""
                   width="17"
                   height="14"
                 />
@@ -687,7 +702,7 @@
               <a href="#footer" aria-label="LinkedIn">
                 <img
                   src="assets/images/Linkedin.png"
-                  alt="LinkedIn"
+                  alt=""
                   width="15"
                   height="15"
                 />
