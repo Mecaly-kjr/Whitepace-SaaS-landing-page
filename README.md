@@ -19,8 +19,8 @@ This project recreates the Whitepace SaaS landing page from a Figma design as pa
 - Recreate the Whitepace landing page from the provided Figma design.
 - Build a complete webpage from the header to the footer.
 - Create a responsive layout for mobile, tablet and desktop.
-- Use semantic HTML5 to structure the webpage.
-- Use CSS3 to style the website.
+- Use semantic HTML5 to structure the web page.
+- Use CSS3 to style the site.
 - Practise Flexbox and CSS Grid.
 - Organise images, icons and logos correctly.
 - Improve my frontend development skills.
@@ -36,14 +36,6 @@ This project recreates the Whitepace SaaS landing page from a Figma design as pa
 - Flexbox
 - CSS Grid
 - CSS Media Queries
-
-**Backend:**
-
-- Not applicable (frontend-only project)
-
-**Database:**
-
-- Not applicable
 
 **Other Tools:**
 
@@ -135,12 +127,12 @@ No npm installation or backend setup is required.
 
 ## 📚 What I Learned
 
-- How to structure a complete webpage using HTML5.
-- How to style websites using CSS3.
+- How to structure a complete web page using HTML5.
+- How to style sites using CSS3.
 - How to use Flexbox and CSS Grid.
-- How to create responsive websites using media queries.
+- How to create responsive sites using media queries.
 - How to work with images, SVGs, logos and Google Fonts.
-- How to convert a Figma design into a real webpage.
+- How to convert a Figma design into a real web page.
 - How to organise project files.
 - How to use Git and GitHub for version control.
 
@@ -148,12 +140,12 @@ No npm installation or backend setup is required.
 
 ## 🚀 Future Improvements
 
-- Improve the accuracy of the website compared with the Figma design.
+- Improve the accuracy of the site compared with the Figma design.
 - Test more screen sizes and devices.
 - Improve accessibility.
 - Optimise images for better loading performance.
 - Refine spacing, typography and alignment.
-- Deploy the completed website.
+- Deploy the completed site.
 
 ---
 
