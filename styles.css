@@ -1,3 +1,4 @@
+
 /* ==========================================================
    1. CSS VARIABLES & RESET
    ========================================================== */
@@ -58,6 +59,28 @@ ul {
   margin-inline: auto;
   position: relative;
   z-index: 1;
+}
+
+/* GENERAL IMAGE SELECTORS */
+
+.os-logos img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.lang-link img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.social-links img {
+  width: auto;
+  height: auto;
+  max-width: 20px;
+  max-height: 20px;
+  object-fit: contain;
 }
 
 /* ==========================================================
@@ -192,7 +215,7 @@ ul {
   background-color: var(--color-white);
 }
 
-.menu-toggle:focus-visible+.hamburger {
+.menu-toggle:focus-visible + .hamburger {
   outline: 3px solid var(--color-yellow);
   outline-offset: 5px;
 }
@@ -207,7 +230,7 @@ ul {
   padding-top: 24px;
 }
 
-.menu-toggle:checked~.nav-wrapper {
+.menu-toggle:checked ~ .nav-wrapper {
   display: flex;
 }
 
@@ -319,7 +342,7 @@ ul {
   align-items: center;
 }
 
-.feature-row+.feature-row {
+.feature-row + .feature-row {
   margin-top: 100px;
 }
 
@@ -641,10 +664,6 @@ ul {
    10. SPONSORS SECTION
    ========================================================== */
 
-/* ==========================================================
-   10. SPONSORS SECTION
-   ========================================================== */
-
 .sponsors-section {
   background-color: var(--color-white);
   color: var(--color-text-dark);
@@ -661,59 +680,6 @@ ul {
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.02em;
-}
-
-/* GENERAL IMAGE SELECTORS */
-
-.os-logos img {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-}
-
-.lang-link img {
-  width: 19px;
-  height: 19px;
-  object-fit: contain;
-}
-
-.social-links img {
-  width: auto;
-  height: auto;
-  max-width: 20px;
-  max-height: 20px;
-  object-fit: contain;
-}
-
-/* SPONSOR LOGOS */
-
-.sponsors-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  gap: 60px;
-}
-
-os-logos img {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-}
-
-.lang-link img {
-  width: 19px;
-  height: 19px;
-  object-fit: contain;
-}
-
-.social-links img {
-  width: auto;
-  height: auto;
-  max-width: 20px;
-  max-height: 20px;
-  object-fit: contain;
 }
 
 .sponsors-list {
@@ -941,12 +907,6 @@ os-logos img {
   margin-top: 16px;
 }
 
-.os-logos img {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-}
-
 /* ==========================================================
    14. FOOTER
    ========================================================== */
@@ -1035,25 +995,11 @@ os-logos img {
   gap: 8px;
 }
 
-.lang-link img {
-  width: 19px;
-  height: 19px;
-  object-fit: contain;
-}
-
 .social-links {
   list-style: none;
   display: flex;
   align-items: center;
   gap: 32px;
-}
-
-.social-links img {
-  width: auto;
-  height: auto;
-  max-width: 20px;
-  max-height: 20px;
-  object-fit: contain;
 }
 
 /* ==========================================================
@@ -1100,8 +1046,7 @@ os-logos img {
   }
 
   .sponsors-list {
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
     justify-content: center;
     gap: 40px;
   }
@@ -1127,11 +1072,6 @@ os-logos img {
   .author-avatar {
     width: 95px;
     height: 95px;
-  }
-
-  .os-logos img {
-    width: 60px;
-    height: 60px;
   }
 
   .footer-top {
@@ -1230,7 +1170,7 @@ os-logos img {
     gap: 60px;
   }
 
-  .feature-row+.feature-row {
+  .feature-row + .feature-row {
     margin-top: 140px;
   }
 
@@ -1410,7 +1350,7 @@ os-logos img {
     gap: 36px;
   }
 
-  .feature-row+.feature-row {
+  .feature-row + .feature-row {
     margin-top: 70px;
   }
 
