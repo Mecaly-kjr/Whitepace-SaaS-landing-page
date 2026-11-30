@@ -17,7 +17,7 @@ This project recreates the Whitepace SaaS landing page from a Figma design as pa
 ## 🎯 Project Goals
 
 - Recreate the Whitepace landing page from the provided Figma design.
-- Build a complete webpage from the header to the footer.
+- Build a complete web page from the header to the footer.
 - Create a responsive layout for mobile, tablet and desktop.
 - Use semantic HTML5 to structure the web page.
 - Use CSS3 to style the site.
@@ -70,7 +70,7 @@ This project recreates the Whitepace SaaS landing page from a Figma design as pa
 
 ## 📷 Screenshots
 
-### Website Screenshots
+### Site Screenshots
 
 ![Whitepace Screenshot 1](assets/images/Screenshot%20From%202026-11-30%2014-08-33.png)
 
