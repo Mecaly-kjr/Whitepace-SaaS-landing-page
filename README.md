@@ -68,21 +68,6 @@ This project recreates the Whitepace SaaS landing page from a Figma design as pa
 
 ---
 
-## 📷 Screenshots
-
-### Site Screenshots
-
-![Whitepace Screenshot 1](assets/images/Screenshot%20From%202026-11-30%2014-08-33.png)
-
-![Whitepace Screenshot 2](assets/images/Screenshot%20From%202026-11-30%2014-08-48.png)
-
-![Whitepace Screenshot 3](assets/images/Screenshot%20From%202026-11-30%2014-03-31.png)
-
-![Whitepace Screenshot 4](assets/images/Screenshot%20From%202026-11-30%2014-04-40.png)
-
-![Whitepace Screenshot 5](assets/images/Screenshot%20From%202026-11-30%2014-06-10.png)
-
----
 
 ## ⚙ Installation & Setup
 
