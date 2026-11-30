@@ -10,9 +10,8 @@
   --color-yellow-hover: #ffd866;
   --color-placeholder: #c4defd;
   --color-text-dark: #212529;
-  --color-white: #ffffff;
-
-  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-white: #fff;
+  --font-inter: "Inter", -apple-system, blinkmacsystemfont, sans-serif;
   --font-dm: "DM Sans", "Inter", sans-serif;
 }
 
@@ -642,6 +641,10 @@ ul {
    10. SPONSORS SECTION
    ========================================================== */
 
+/* ==========================================================
+   10. SPONSORS SECTION
+   ========================================================== */
+
 .sponsors-section {
   background-color: var(--color-white);
   color: var(--color-text-dark);
@@ -659,6 +662,30 @@ ul {
   line-height: 1.2;
   letter-spacing: -0.02em;
 }
+
+/* GENERAL IMAGE SELECTORS */
+
+.os-logos img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.lang-link img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.social-links img {
+  width: auto;
+  height: auto;
+  max-width: 20px;
+  max-height: 20px;
+  object-fit: contain;
+}
+
+/* SPONSOR LOGOS */
 
 .sponsors-list {
   list-style: none;
